@@ -1134,10 +1134,10 @@ document.querySelectorAll('.gd-c[href^="#"]').forEach(function(a){
 
 {{-- ── LRC Footer (always glass mode - OUTSIDE lrc-wrap) ── --}}
 <div class="lrc-footer">
-  <a href="https://github.com/MANFahrer-GF" target="_blank">Landing Rate Corrections</a>
+  Landing Rate Corrections
   &mdash; crafted with
   <span class="lrc-footer-heart">&#9829;</span>
-  in Germany by Thomas Kant
+  in Greece by Nexus Air Group
 </div>
 
 @endsection

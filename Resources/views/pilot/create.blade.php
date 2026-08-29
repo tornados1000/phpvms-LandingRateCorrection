@@ -345,10 +345,10 @@ textarea.lrc-inp { resize:vertical;min-height:110px; }
 @keyframes lrc-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
 </style>
 <div class="lrc-footer">
-  <a href="https://github.com/MANFahrer-GF" target="_blank">Landing Rate Corrections</a>
+  Landing Rate Corrections
   &mdash; crafted with
   <span class="lrc-footer-heart">&#9829;</span>
-  in Germany by Thomas Kant
+  in Greece by Nexus Air Group
 </div>
 
 @endsection
