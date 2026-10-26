@@ -5,6 +5,22 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.2.5] — 2026-10-26
+
+### Changed
+- **Guide: evidence advice** (`guide_submit_tip`, `guide_faq_a2`) in all 9 languages — the best evidence is now the AeroACARS flight log or the flight on the live map. A screenshot of the cockpit VSI or a replay tool is no longer recommended: since AeroACARS 1.6.3 the instrument deliberately lags the real sink rate and is not proof. The form is meant for genuine failures (0 ft/min, connection lost before touchdown, missing recording). es, fr, it, ja, pt-br, pt-pt and tr now have real translations for both keys instead of the English fallback.
+
+---
+
+## [1.2.4] — 2026-10-26
+
+### Fixed
+- **HTTP 500 on double submit** — submitting the correction form twice (e.g. a second tap on iPad while the admin e-mails were still being sent) inserted a second pending row and failed on the unique index `(pirep_id, status)`. `store()` now redirects to the overview with a notice if a pending request already exists; two truly simultaneous requests are caught as well.
+- **Submit button** is disabled after the first click and re-enabled when the browser restores the page via "Back".
+- **Approved PIREPs** can no longer be re-requested via a hand-typed URL (same rule as the overview already applied); approving such a request would have hit the same unique index.
+
+---
+
 ## [1.2.3] — 2025-03-10
 
 ### Added
