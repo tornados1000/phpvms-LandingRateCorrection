@@ -5,6 +5,20 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ---
 
+## [1.2.7] — 2026-12-14
+
+### Changed
+- **Pilot pages use Phosphor icons instead of emojis and text symbols.** Tabs, the built-in guide, empty states, status tags and the request form showed emojis (📖, 📊, ⏳ …) and characters like ≡ or ✦, which render differently on every system and clash with most themes. They are now Phosphor icons, which the module already loaded. The request form now loads the icon font as well. No change to data or behaviour.
+
+---
+
+## [1.2.6] — 2026-12-13
+
+### Fixed
+- **Pilot pages show landing rates as whole numbers.** Rates were printed raw from the PIREP (e.g. `-252.98 ft/min`), which reads oddly and uses a decimal point in every language. The pilot overview, the implausible list, the request history and the request form now show `-253 ft/min`. Stored values are unchanged.
+
+---
+
 ## [1.2.5] — 2026-10-26
 
 ### Changed
